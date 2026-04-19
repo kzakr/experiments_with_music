@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/music/__init__.py
+src/music/pdf_creator.py
+src/music/spectrogram_plots.py
+src/postgres_handler/__init__.py
+src/project.egg-info/PKG-INFO
+src/project.egg-info/SOURCES.txt
+src/project.egg-info/dependency_links.txt
+src/project.egg-info/requires.txt
+src/project.egg-info/top_level.txt
+src/stock_exchange/__init__.py
+src/stock_exchange/ticker_handler.py
+src/stock_exchange/yahoo_handler.py
+src/stock_exchange/yahoo_result.py
