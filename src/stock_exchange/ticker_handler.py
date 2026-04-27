@@ -33,7 +33,8 @@ class TickerHandler:
     
     def remove_etf(self, df: pd.DataFrame, filter_column: str = 'Name') -> pd.DataFrame:
         logger.info(f"Removing ETF entries from DataFrame  using column '{filter_column}'")
-        filtered_df = df[(df[filter_column].str.upper() != 'ETF') & (~df[filter_column].str.contains('ETF')) & (~df[filter_column].str.contains('Trust')) & (~df[filter_column].str.contains('Fund')) & (~df[filter_column].str.contains('Shares'))]
+        filtered_df = df[(df[filter_column].str.upper() != 'ETF') & (~df[filter_column].str.contains('ETF')) 
+                         & (~df[filter_column].str.contains('Trust')) & (~df[filter_column].str.contains('Fund')) & (~df[filter_column].str.contains('Shares'))]
         logger.info(f"Removed ETF entries, remaining {len(filtered_df)} rows")
         return filtered_df
     
