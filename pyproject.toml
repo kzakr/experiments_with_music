@@ -1,0 +1,16 @@
+[project]
+name = "project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "ruff>=0.15.10",
+    "librosa",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "yfinance",
+    "reportlab",
+    "python-dotenv",  # For loading .env files
+]
