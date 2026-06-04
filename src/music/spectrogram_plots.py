@@ -19,7 +19,7 @@ class SpectogramPlots(PlotMixin):
         Args:
             
         """
-        self.colorforamt_string = colorbar_format_string
+        self.colorbar_format_string = colorbar_format_string
         self.x_axis = x_axis
         self.y_axis = y_axis
 
@@ -40,8 +40,8 @@ class SpectogramPlots(PlotMixin):
             colorbar_format_string (str, optional): Format string for colorbar. Defaults to "%+2.f".
         """
         plt.figure(figsize=(12, 5))
-        librosa.display.specshow(self.y, 
-                                 sr=self.sr, 
+        librosa.display.specshow(y, 
+                                 sr=sr, 
                                  hop_length=hop_length, 
                                  x_axis=self.x_axis, 
                                  y_axis=self.y_axis)
