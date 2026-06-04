@@ -3,7 +3,7 @@ name = "project"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.12"
 dependencies = [
     "ruff>=0.15.10",
     "librosa",
@@ -13,4 +13,9 @@ dependencies = [
     "yfinance",
     "reportlab",
     "python-dotenv",  # For loading .env files
+    "click>=8.1.8",
+    "typing>=3.10.0.0",
+    "opencv-python>=4.13.0.92",
+    "tensorflow>=2.21.0",
+    "soundfile>=0.13.1",
 ]

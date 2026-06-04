@@ -7,3 +7,4 @@
 # Local environment and editor settings
 .venv/
 .vscode/
+.venv/*
