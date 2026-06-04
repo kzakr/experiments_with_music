@@ -1,2 +1,9 @@
 *.wav
 *.pyc
+*.png
+*.csv
+.env
+
+# Local environment and editor settings
+.venv/
+.vscode/
